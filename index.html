@@ -1,289 +1,212 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>K V Dayananda | Portfolio</title>
-    <meta name="description"
-        content="Portfolio of K V Dayananda - Python Developer, AI/ML Enthusiast, and Full Stack Web Developer.">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;400;600;800&display=swap"
-        rel="stylesheet">
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10141d">
+  <meta name="description" content="K V Dayananda's software portfolio: Python, computer vision, machine learning, full-stack development and interactive web design. Explore selected public GitHub projects.">
+  <meta property="og:title" content="K V Dayananda | Software & AI Portfolio">
+  <meta property="og:description" content="Selected work in computer vision, AI-powered applications and interactive web design.">
+  <meta property="og:type" content="website">
+  <title>K V Dayananda | Software &amp; AI Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-    <!-- Background Elements -->
-    <canvas id="particles-bg"></canvas>
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-
-    <!-- Navigation -->
-    <nav class="navbar glass">
-        <div class="nav-content">
-            <a href="#" class="logo">K V Daya<span class="highlight">nanda.</span></a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact" class="btn-primary-sm">Contact Me</a></li>
-            </ul>
-            <div class="menu-toggle">
-                <i class="fas fa-bars"></i>
-            </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">KD</span><span>K V Dayananda<span class="brand-dot">.</span></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="shell hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal"></span> Software development &amp; applied AI</p>
+        <h1 id="hero-title">Hi, I'm<br><span>K V Dayananda.</span></h1>
+        <p class="hero-lead">Building software that connects intelligent systems with thoughtful user experiences.</p>
+        <p class="hero-description">Based in Karnataka, India. I work with Python, machine learning and modern web technologies, turning ideas into practical prototypes and applications.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://github.com/kvdayananda" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="hero" class="hero section-padding">
-        <div class="container hero-container">
-            <div class="hero-content hidden-left">
-                <h2 class="greeting">Hello, I'm</h2>
-                <h1 class="name">K V Dayananda</h1>
-                <h3 class="role"><span class="highlight typed-text"></span><span class="cursor">&nbsp;</span></h3>
-                <p class="bio">
-                    Python Developer, AI/ML Enthusiast, and Full Stack Web Developer
-                    creating modern, responsive, and intelligent web applications.
-                </p>
-                <div class="hero-actions">
-                    <a href="#projects" class="btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
-                    <a href="#contact" class="btn-secondary">Contact Me</a>
-                </div>
-            </div>
-            <div class="hero-image-container hidden-right">
-                <div class="image-wrapper glass">
-                    <img src="assets/profile.png" alt="K V Dayananda - Profile">
-                </div>
-                <div class="floating-badge badge-1 glass">
-                    <i class="fab fa-python highlight"></i>
-                    <span>Python </span>
-                </div>
-                <div class="floating-badge badge-2 glass">
-                    <i class="fas fa-brain highlight"></i>
-                    <span>AI/ML</span>
-                </div>
-                <div class="floating-badge badge-3 glass">
-                    <i class="fas fa-layer-group highlight"></i>
-                    <span>Full Stack</span>
-                </div>
-                <div class="floating-badge badge-4 glass">
-                    <i class="fas fa-code highlight"></i>
-                    <span>Problem Solver</span>
-                </div>
-            </div>
+      </div>
+      <aside class="hero-profile" aria-label="Profile">
+        <div class="portrait-frame">
+          <img src="assets/profile.png" alt="Portrait of K V Dayananda" width="600" height="600" fetchpriority="high">
+          <span class="portrait-index" aria-hidden="true">01 / PORTFOLIO</span>
         </div>
+        <div class="profile-caption">
+          <div><span class="small-label">FOCUS</span><strong>Python · AI · Web</strong></div>
+          <span class="location">Karnataka, India</span>
+        </div>
+      </aside>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about section-padding">
-        <div class="container">
-            <div class="section-header hidden-up">
-                <h2>About <span class="highlight">Me</span></h2>
-                <div class="underline"></div>
-            </div>
-            <div class="about-content glass hidden-up">
-                <p>
-                    I am a Full stack web developer from Karnataka, India, specializing in
-                    Python development, machine learning projects, and modern web
-                    applications. I enjoy building intelligent systems, automation
-                    tools, AI-powered platforms, and professional websites with modern
-                    UI/UX.
-                </p>
-                <div class="stats">
-                    <div class="stat-item">
-                        <h3 class="stat-number">5+</h3>
-                        <p>Projects Completed</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3 class="stat-number">1+</h3>
-                        <p>Years Experience</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3 class="stat-number">100%</h3>
-                        <p>Dedication</p>
-                    </div>
-                </div>
-            </div>
+    <section class="shell section about" id="about" aria-labelledby="about-title">
+      <div class="section-kicker"><span>01</span> / ABOUT</div>
+      <div class="about-grid">
+        <h2 id="about-title">Curiosity, code, and practical problem-solving.</h2>
+        <div>
+          <p>My interests span computer vision, software automation, machine learning and web development. I enjoy exploring how models, APIs and interfaces can work together in useful applications.</p>
+          <p>Explore the projects below for source code, technologies and their current development status.</p>
         </div>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills section-padding">
-        <div class="container">
-            <div class="section-header hidden-up">
-                <h2>My <span class="highlight">Skills</span></h2>
-                <div class="underline"></div>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-card glass hidden-up" style="transition-delay: 100ms;">
-                    <i class="fab fa-python skill-icon"></i>
-                    <h3>Python</h3>
-                </div>
-                <div class="skill-card glass hidden-up" style="transition-delay: 200ms;">
-                    <i class="fas fa-flask skill-icon"></i>
-                    <h3>Flask</h3>
-                </div>
-                <div class="skill-card glass hidden-up" style="transition-delay: 300ms;">
-                    <i class="fab fa-html5 skill-icon"></i>
-                    <h3>HTML</h3>
-                </div>
-                <div class="skill-card glass hidden-up" style="transition-delay: 400ms;">
-                    <i class="fab fa-css3-alt skill-icon"></i>
-                    <h3>CSS</h3>
-                </div>
-                <div class="skill-card glass hidden-up" style="transition-delay: 100ms;">
-                    <i class="fab fa-js skill-icon"></i>
-                    <h3>JavaScript</h3>
-                </div>
-                <div class="skill-card glass hidden-up" style="transition-delay: 200ms;">
-                    <i class="fas fa-robot skill-icon"></i>
-                    <h3>AI & ML</h3>
-                </div>
-                <div class="skill-card glass hidden-up" style="transition-delay: 300ms;">
-                    <i class="fas fa-database skill-icon"></i>
-                    <h3>MongoDB</h3>
-                </div>
-                <div class="skill-card glass hidden-up" style="transition-delay: 400ms;">
-                    <i class="fas fa-server skill-icon"></i>
-                    <h3>SQLite</h3>
-                </div>
-                <div class="skill-card glass hidden-up" style="transition-delay: 100ms;">
-                    <i class="fas fa-mobile-alt skill-icon"></i>
-                    <h3>Responsive</h3>
-                </div>
-                <div class="skill-card glass hidden-up" style="transition-delay: 200ms;">
-                    <i class="fas fa-search skill-icon"></i>
-                    <h3>SEO</h3>
-                </div>
-                <div class="skill-card glass hidden-up" style="transition-delay: 300ms;">
-                    <i class="fab fa-git-alt skill-icon"></i>
-                    <h3>Git</h3>
-                </div>
-                <div class="skill-card glass hidden-up" style="transition-delay: 400ms;">
-                    <i class="fab fa-github skill-icon"></i>
-                    <h3>GitHub</h3>
-                </div>
-            </div>
+    <section class="shell section" id="projects" aria-labelledby="projects-title">
+      <div class="section-kicker"><span>02</span> / SELECTED WORK</div>
+      <div class="section-heading">
+        <div><h2 id="projects-title">Featured projects</h2><p>Five public projects across computer vision, applied AI and web development.</p></div>
+        <div class="filters" id="project-filters" aria-label="Filter projects" role="group" hidden>
+          <button type="button" aria-pressed="true" data-filter="all">All</button>
+          <button type="button" aria-pressed="false" data-filter="ai">AI / ML</button>
+          <button type="button" aria-pressed="false" data-filter="fullstack">Full stack</button>
+          <button type="button" aria-pressed="false" data-filter="design">UI / UX</button>
         </div>
+      </div>
+      <p class="sr-only" id="filter-status" aria-live="polite"></p>
+      <div class="projects-grid" id="project-grid">
+
+        <article class="project-card project-feature" data-categories="ai">
+          <div class="project-visual vision" aria-hidden="true">
+            <span class="visual-badge">COMPUTER VISION</span>
+            <svg viewBox="0 0 320 180" class="project-art">
+              <path d="M20 20h44 M20 20v36 M300 20h-44 M300 20v36 M20 160h44 M20 160v-36 M300 160h-44 M300 160v-36" fill="none" stroke="currentColor" stroke-width="2" opacity=".45"/>
+              <rect x="108" y="26" width="104" height="128" rx="12" fill="none" stroke="currentColor" stroke-dasharray="5 4"/>
+              <circle cx="160" cy="59" r="18" fill="none" stroke="currentColor" stroke-width="3"/>
+              <path d="M118 139v-17q0-34 42-34t42 34v17" fill="none" stroke="currentColor" stroke-width="3"/>
+              <rect x="138" y="34" width="44" height="48" rx="3" fill="none" stroke="currentColor" opacity=".7"/>
+              <path d="M37 110h45m156-38h45M43 104v12m234-50v12" fill="none" stroke="currentColor" opacity=".7"/>
+              <circle cx="39" cy="34" r="4" fill="currentColor"/>
+            </svg>
+            <span class="visual-caption">DETECTION / TRACKING / FPS</span>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>01 · AI / ML</span><span class="status">Prototype</span></div>
+            <h3>Real-time Human Detection</h3>
+            <p>A webcam-based computer vision prototype for people tracking, visible-face detection, confidence and FPS monitoring. Includes model-training and evaluation scripts.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>YOLO</li><li>OpenCV</li><li>MediaPipe</li><li>PyTorch</li></ul>
+            <a class="project-link" href="https://github.com/kvdayananda/realtime-human-detection" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-categories="ai fullstack">
+          <div class="project-visual security" aria-hidden="true">
+            <span class="visual-badge">CYBERSECURITY</span>
+            <svg viewBox="0 0 320 180" class="project-art">
+              <path d="M160 20 226 48v47c0 35-26 55-66 68-40-13-66-33-66-68V48Z" fill="none" stroke="currentColor" stroke-width="3"/>
+              <path d="m133 89 18 18 37-42" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M38 56h39M38 88h39M243 115h39M243 144h39" stroke="currentColor" opacity=".45"/>
+              <circle cx="37" cy="56" r="4" fill="currentColor"/><circle cx="283" cy="144" r="4" fill="currentColor"/>
+            </svg>
+            <span class="visual-caption">URL RISK / ML SERVICE</span>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>02 · FULL STACK</span><span class="status">Development</span></div>
+            <h3>Block Bord AI</h3>
+            <p>Cybersecurity platform prototype combining a Laravel application, Python risk-analysis service and browser extension for investigating suspicious URLs and domains.</p>
+            <ul class="tags" aria-label="Technologies"><li>Laravel</li><li>FastAPI</li><li>MySQL</li><li>XGBoost</li></ul>
+            <a class="project-link" href="https://github.com/kvdayananda/block-bord" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-categories="design">
+          <div class="project-visual luxury" aria-hidden="true">
+            <span class="visual-badge">DESIGN CONCEPT</span>
+            <svg viewBox="0 0 320 180" class="project-art">
+              <path d="M160 31 225 69 160 107 95 69Z M95 69v58l65 38 65-38V69 M160 107v58" fill="none" stroke="currentColor" stroke-width="2"/>
+              <ellipse cx="160" cy="105" rx="126" ry="40" fill="none" stroke="currentColor" stroke-dasharray="4 6" opacity=".5" transform="rotate(-15 160 105)"/>
+              <circle cx="264" cy="73" r="5" fill="currentColor"/>
+            </svg>
+            <span class="visual-caption">REACT / INTERACTIVE 3D</span>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>03 · UI / UX</span><span class="status">Design demo</span></div>
+            <h3>USELESS™ Luxury</h3>
+            <p>A fictional luxury storefront for a design competition, with an interactive product catalogue, 3D viewers and a simulated shopping experience. No real payments.</p>
+            <ul class="tags" aria-label="Technologies"><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Three.js</li></ul>
+            <a class="project-link" href="https://github.com/kvdayananda/USELESS-LUXURY" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-categories="ai fullstack">
+          <div class="project-visual video" aria-hidden="true">
+            <span class="visual-badge">CREATIVE AI</span>
+            <svg viewBox="0 0 320 180" class="project-art">
+              <rect x="62" y="37" width="196" height="108" rx="9" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="m145 67 38 24-38 24Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M82 127h154 M102 19v10m38-10v10m40-10v10m38-10v10M102 153v9m38-9v9m40-9v9m38-9v9" stroke="currentColor" opacity=".6"/>
+              <circle cx="113" cy="127" r="4" fill="currentColor"/>
+            </svg>
+            <span class="visual-caption">TEXT / VIDEO WORKFLOW</span>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>04 · AI / WEB</span><span class="status">In development</span></div>
+            <h3>VisionForge AI</h3>
+            <p>A text-to-video platform under development with a React dashboard, Python APIs and planned generation, creator tools and publishing workflows. Live integrations are not claimed as complete.</p>
+            <ul class="tags" aria-label="Technologies"><li>React</li><li>Vite</li><li>Python</li><li>FastAPI</li></ul>
+            <a class="project-link" href="https://github.com/kvdayananda/Text-to-Video" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-categories="ai">
+          <div class="project-visual data" aria-hidden="true">
+            <span class="visual-badge">APPLIED ML</span>
+            <svg viewBox="0 0 320 180" class="project-art">
+              <path d="M63 141h202M63 141V37" fill="none" stroke="currentColor" stroke-width="2" opacity=".5"/>
+              <rect x="88" y="103" width="27" height="38" fill="currentColor" opacity=".3"/>
+              <rect x="133" y="78" width="27" height="63" fill="currentColor" opacity=".48"/>
+              <rect x="178" y="56" width="27" height="85" fill="currentColor" opacity=".65"/>
+              <rect x="223" y="89" width="27" height="52" fill="currentColor" opacity=".35"/>
+              <path d="m88 89 44-22 46 14 46-38" fill="none" stroke="currentColor" stroke-width="3"/>
+              <circle cx="224" cy="43" r="5" fill="currentColor"/>
+            </svg>
+            <span class="visual-caption">CLASSIFICATION / FLASK</span>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>05 · MACHINE LEARNING</span><span class="status">Learning project</span></div>
+            <h3>Stroke Prediction</h3>
+            <p>An educational Flask application demonstrating tabular data preprocessing and Random Forest classification. Research and learning only, not a clinical or diagnostic tool.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>Flask</li><li>scikit-learn</li><li>pandas</li></ul>
+            <a class="project-link" href="https://github.com/kvdayananda/Stroke_Prediction-" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+      <div class="more-work"><p>Explore the rest of my public repositories on GitHub.</p><a href="https://github.com/kvdayananda?tab=repositories" target="_blank" rel="noopener noreferrer">All public repositories <span aria-hidden="true">↗</span></a></div>
     </section>
 
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects section-padding">
-        <div class="container">
-            <div class="section-header hidden-up">
-                <h2>Featured <span class="highlight">Projects</span></h2>
-                <div class="underline"></div>
-            </div>
-            <div class="projects-grid">
-                <!-- Project 1 -->
-                <div class="project-card glass hidden-up">
-                    <div class="project-content">
-                        <h3>Face Attendance System</h3>
-                        <p>AI-powered face recognition attendance system using Python, Flask, OpenCV, and database
-                            integration.</p>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>OpenCV</span>
-                            <span>Flask</span>
-                        </div>
-                    </div>
-                </div>
-                <!-- Project 2 -->
-                <div class="project-card glass hidden-up" style="transition-delay: 200ms;">
-                    <div class="project-content">
-                        <h3>Universal Downloader</h3>
-                        <p>Professional file conversion and video downloader platform with Flask backend and MongoDB
-                            support.</p>
-                        <div class="project-tags">
-                            <span>Flask</span>
-                            <span>MongoDB</span>
-                            <span>API</span>
-                        </div>
-                    </div>
-                </div>
-                <!-- Project 3 -->
-                <div class="project-card glass hidden-up">
-                    <div class="project-content">
-                        <h3>Kids Learn Hub</h3>
-                        <p>Educational learning platform for children with interactive lessons, memberships, and games.
-                        </p>
-                        <div class="project-tags">
-                            <span>Full Stack</span>
-                            <span>UI/UX</span>
-                        </div>
-                    </div>
-                </div>
-                <!-- Project 4 -->
-                <div class="project-card glass hidden-up" style="transition-delay: 200ms;">
-                    <div class="project-content">
-                        <h3>Churn Prediction Website</h3>
-                        <p>Machine learning based customer churn prediction platform with analytics dashboard.</p>
-                        <div class="project-tags">
-                            <span>Machine Learning</span>
-                            <span>Analytics</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="shell section" id="skills" aria-labelledby="skills-title">
+      <div class="section-kicker"><span>03</span> / TECHNOLOGIES</div>
+      <h2 id="skills-title">Technical toolkit</h2>
+      <p class="section-description">Tools used across my selected projects, grouped by application area.</p>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-num" aria-hidden="true">01</span><h3>AI &amp; Machine Learning</h3><ul><li>Python</li><li>OpenCV</li><li>YOLO</li><li>MediaPipe</li><li>PyTorch</li><li>scikit-learn</li></ul></article>
+        <article class="skill-card"><span class="skill-num" aria-hidden="true">02</span><h3>Web &amp; Backend</h3><ul><li>HTML / CSS</li><li>JavaScript</li><li>React</li><li>Flask</li><li>FastAPI</li><li>Laravel</li><li>MySQL</li></ul></article>
+        <article class="skill-card"><span class="skill-num" aria-hidden="true">03</span><h3>Development &amp; Design</h3><ul><li>Git</li><li>GitHub</li><li>Docker</li><li>Vite</li><li>Tailwind CSS</li><li>Three.js</li><li>Responsive UI</li></ul></article>
+      </div>
     </section>
 
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section-padding">
-        <div class="container">
-            <div class="contact-wrapper glass hidden-up">
-                <div class="contact-info">
-                    <h2>Let's Work <span class="highlight">Together</span></h2>
-                    <p>I'm currently available for freelance work and full-time opportunities. Send me a message and
-                        let's build something amazing.</p>
-                    <div class="contact-links">
-                        <a href="https://www.linkedin.com/in/k-v-dayananda" class="btn-social" target="_blank"><i
-                                class="fab fa-linkedin"></i> LinkedIn</a>
-                        <a href="https://github.com/kvdayananda" class="btn-social" target="_blank"><i
-                                class="fab fa-github"></i>
-                            GitHub</a>
-                    </div>
-                </div>
-                <div class="contact-form">
-                    <form id="contactForm" onsubmit="event.preventDefault(); alert('Message Sent Successfully!');">
-                        <div class="input-group">
-                            <input type="text" id="name" required>
-                            <label for="name">Your Name</label>
-                        </div>
-                        <div class="input-group">
-                            <input type="email" id="email" required>
-                            <label for="email">Your Email</label>
-                        </div>
-                        <div class="input-group">
-                            <textarea id="message" rows="4" required></textarea>
-                            <label for="message">Your Message</label>
-                        </div>
-                        <button type="submit" class="btn-primary" style="width: 100%;">Send Message <i
-                                class="fas fa-paper-plane"></i></button>
-                    </form>
-                </div>
-            </div>
+    <section class="shell section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <div class="section-kicker"><span>04</span> / GET IN TOUCH</div>
+          <h2 id="contact-title">Let's connect.</h2>
+          <p>Interested in discussing a project, collaboration or opportunity? Find me on LinkedIn or explore my code on GitHub.</p>
         </div>
+        <div class="contact-actions">
+          <a class="button primary" href="https://www.linkedin.com/in/k-v-dayananda" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://github.com/kvdayananda" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
     </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Dayananda Portfolio. All Rights Reserved.</p>
-        </div>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="script.js"></script>
+  </main>
+  <footer class="shell footer"><span>© 2026 K V Dayananda.</span><a href="#top">Back to top ↑</a></footer>
 </body>
-
 </html>
